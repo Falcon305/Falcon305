@@ -15,7 +15,7 @@
 
 I'm a senior engineer with 6+ years shipping production software, now focused on **evaluating and hardening AI agents** — building the eval pipelines, reliability guardrails, and MCP tooling that make agent output something you can actually trust in production, not just hope about.
 
-- 🤖 **AI agents & MCP** — agentic systems on Claude Code + the Model Context Protocol, with eval suites that gate what ships
+- 🤖 **AI agents & MCP** — agentic systems + the Model Context Protocol, with eval suites that gate what ships
 - 🧪 **Agent reliability & safety** — turning "the AI probably got it right" into something measurable
 - 🏗️ **Full-stack delivery** — React / Next.js front ends, Node / NestJS / Laravel / Python / Go back ends
 - 💸 **High-trust systems** — fintech lending (KYC, payments, multi-tenancy) and on-chain Solidity where correctness isn't optional
